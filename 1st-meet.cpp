@@ -36,6 +36,14 @@ int main() {
     
     cout << "Nama : " << name5 << endl; // output
     cout << "Kelas: " << d;            // output
+
+    cout << "Masukan nilai X: ";
+    cin >> x ;
+    
+    cout << "Masukan nilai Y: ";
+    cin >> y ;
+    
+    cout << "Nilai X + Y adalah : " << x + y ;
     
     return 0;
 }
